@@ -55,3 +55,17 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Local secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.secrets/
+credentials.json
